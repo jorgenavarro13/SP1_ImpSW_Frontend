@@ -1,4 +1,4 @@
- const REMOTE_URL = "http://localhost:8000/";
+ const REMOTE_URL = "https://sp1-impsw.onrender.com/";
 
         async function loadRemotePage() {
             const status = document.getElementById("status");
